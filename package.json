@@ -1,0 +1,25 @@
+{
+  "name": "design-vocabulary-skill",
+  "version": "0.1.0",
+  "description": "design-vocabulary-skill is a Markdown skill pack that gives coding agents design verbs plus an offline UI slop linter.",
+  "keywords": ["agent-skills", "claude-code", "ai-agents", "frontend", "design", "ui-design", "anti-slop", "ai-slop", "design-system", "css-lint", "codex", "cursor", "accessibility", "skill-md", "typescript"],
+  "homepage": "https://github.com/NHTanvir/design-vocabulary-skill",
+  "repository": { "type": "git", "url": "git+https://github.com/NHTanvir/design-vocabulary-skill.git" },
+  "license": "MIT",
+  "author": "NHTanvir",
+  "type": "module",
+  "bin": { "design-vocabulary-skill": "skills/design-vocabulary/scripts/design-vocab.mjs" },
+  "files": ["skills"],
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "esbuild src/cli.ts --bundle --platform=node --format=esm --target=node22 --legal-comments=inline --outfile=skills/design-vocabulary/scripts/design-vocab.mjs",
+    "typecheck": "tsc",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check": "npm run -s typecheck && npm run -s build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}
