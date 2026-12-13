@@ -1,0 +1,7 @@
+{
+  "name": "design-vocabulary-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "design-vocabulary", "source": "./", "description": "Twelve design verbs and an offline UI linter for coding agents", "version": "0.1.0" }
+  ]
+}
